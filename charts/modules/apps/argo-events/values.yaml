@@ -47,7 +47,7 @@ argo-events:
     jetstream:
       versions:
       - version: "2.10.10"
-        natsImage: nats:2.10.10
+        natsImage: nats:2.15.3@sha256:6de28a10aa577754e6075e0471b4c9c700d62effc23ad62574f7302646210493
         metricsExporterImage: natsio/prometheus-nats-exporter:0.14.0
         configReloaderImage: natsio/nats-server-config-reloader:0.14.0
         startCommand: /nats-server
