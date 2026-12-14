@@ -70,7 +70,7 @@ common-res:
               fsGroupChangePolicy: OnRootMismatch
             containers:
               - name: filestash-app
-                image: machines/filestash
+                image: machines/filestash@sha256:179c3bb8b65fdc78808997ef5f500330b8bb024d0cf15aaecb7a9ecf9db1065b
                 imagePullPolicy: IfNotPresent
                 tty: false
                 stdin: false
